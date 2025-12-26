@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    overflow-x: hidden;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em 4em;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    position: sticky;
+    border-bottom: 1px solid rgba(151, 145, 145, 0.233);
+    box-shadow: 0 2px 5px rgba(46, 45, 45, 0.603);
+}
+header nav ul{
+    display: flex;
+    gap: 2em;
+    font-size: 1.2em;
+}
+header nav ul li{
+    position: relative;
+    padding: .2em;
+}
+header nav ul li:hover{
+    background-color: rgba(151, 145, 145, 0.233);
+    transition: 500ms;
+    cursor: pointer;
+}
+header nav ul li::before{
+    content: "";
+    position: absolute;
+    border: 2px solid rgb(0, 0, 0);
+    border-bottom: none;
+    border-right: none;
+    width: 20%;
+    height: 25%;
+    left: -.1em;
+    top: -.05em;
+    transform: translateX(-1);
+    transition: 500ms;
+}
+header nav ul li::after{
+    content: "";
+    position: absolute;
+    border: 2px solid rgb(0, 0, 0);
+    border-top: none;
+    border-left: none;
+    width: 20%;
+    height: 30%;
+    right: -.1em;
+    bottom: -.05em;
+    transform: translateX(-1);
+    transition: 500ms;
+}
+header nav ul li:hover::before{
+    height: 100%;
+    width: 100%;
+    transition: all 0.5s ease;
+    border-color: deeppink;
+}
+header nav ul li:hover::after{
+    height: 100%;
+    width: 100%;
+    transition: all 0.5s ease;
+    border-color: deeppink;
+}
+header nav ul li a{
+    color: deeppink;
+    text-align: center;
+}
+.title{
+    background: url(./Images/bg.jpg) center/cover;
+    height: 700px;
+}
+.title div{
+    padding-left: 5em;
+    padding-top: 13em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title div h1{
+    margin-bottom: .5em;
+}
+.more{
+    padding: 1em 1.7em;
+    font-size: 1em;
+    color: white;
+    background-color: deeppink;
+    border: none;
+    border-radius: 1em;
+}
+.more:hover{
+    color: deeppink;
+    background-color: white;
+    border: 1px solid deeppink;
+    cursor: pointer;
+}
+.title_about{
+    margin-top: 3em;
+    padding: 3em;
+    text-align: center;
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 0 5em;
+    gap: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.about_1{
+    padding: 1.6em;
+}
+.content_presentation{
+    text-align: center;
+    padding: 5em 1.6em 4em 1.6em;
+}
+.presentation{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2em;
+    padding: 0 4em 1em 4em;
+}
+.image_presentation{
+    height: 350px;
+    width: 1000px;
+    background: url(./Images/c-1.jpg) center/cover;
+}
+.image_presentation:hover .text_hidden{
+    background-color: rgba(243, 238, 238, 0.603);
+    height: 100%;
+    width: 100%;
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+}  
+.image_presentation_1{
+    height: 350px;
+    width: 1000px;
+    background: url(./Images/c-2.jpg) center/cover;
+}
+.image_presentation_1:hover .text_hidden{
+    background-color: rgba(243, 238, 238, 0.5);
+    height: 100%;
+    width: 100%;
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+}  
+.image_presentation_2{
+    height: 350px;
+    width: 1000px;
+    background: url(./Images/c-3.jpg) center/cover;
+}
+.image_presentation_2:hover .text_hidden{
+    background-color: rgba(243, 238, 238, 0.5);
+    height: 100%;
+    width: 100%;
+    
+}
+.image_presentation_2:hover .text_hidden{
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}  
+.text_hidden{
+    text-align: center;
+    padding: 1em;
+    padding-top: 6.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    transform: translateY(-135px);
+    visibility: hidden;
+    opacity: 0;
+}
+.text_hidden h2{
+    margin-bottom: .5em;
+}
+.text_hidden p{
+    margin-bottom: 1em;
+}
+.text_hidden button{
+    padding: .8em 1.5em;
+    background-color: deeppink;
+    color: white;
+    border: none;
+    border-radius: .5em;
+}
+.text_hidden button:hover{
+    background-color: white;
+    color: deeppink;
+    border: 1px solid deeppink;
+    cursor: pointer;
+}
